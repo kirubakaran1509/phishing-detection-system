@@ -1,0 +1,24 @@
+﻿# Large datasets
+dataset/
+ml/data/
+ml/saved_models/
+
+# Large file types
+*.csv
+*.pkl
+*.pt
+*.h5
+*.model
+
+# Environment
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
